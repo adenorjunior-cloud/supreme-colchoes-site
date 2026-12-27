@@ -10,6 +10,9 @@ export const metadata: Metadata = {
 };
 
 export default function StoresPage() {
+  const storeOrder = ["paralela", "itaigara", "brotas"];
+  const orderedStores = [...stores].sort((a, b) => storeOrder.indexOf(a.slug) - storeOrder.indexOf(b.slug));
+
   return (
     <main id="conteudo">
       <section className="catalog-hero">
@@ -26,7 +29,7 @@ export default function StoresPage() {
           </div>
         </div>
         <div className="location-grid">
-          {stores.map((store) => (
+          {orderedStores.map((store) => (
             <article className="location-card" key={store.slug}>
               <p className="eyebrow">{store.neighborhood.toUpperCase()} · SALVADOR · BAHIA</p>
               <h3>{store.name.replace("Supreme Colchões ", "")}</h3>

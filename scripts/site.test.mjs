@@ -6,9 +6,11 @@ import { stores } from '../lib/stores.ts';
 import { products } from '../lib/products.ts';
 import { sizes } from '../lib/sizes.ts';
 test('WhatsApp uses each confirmed store contact and encodes messages', () => {
-  assert.equal(stores.length, 2);
+  assert.equal(stores.length, 3);
   assert.match(whatsappLink(stores[0].whatsapp, 'Olá & projeto'), /^https:\/\/wa.me\/5571981354567\?text=Ol%C3%A1%20%26%20projeto$/);
   assert.match(whatsappLink(stores[1].whatsapp), /wa.me\/5571993218905/);
+  assert.match(whatsappLink(stores[2].whatsapp), /wa.me\/5571993218905/);
+  assert.equal(stores[2].phone, '(71) 3838-8535');
   assert.throws(() => whatsappLink('invalid'));
 });
 test('production URL is optional and rejects credentials and paths', () => {
@@ -29,3 +31,4 @@ test('offers have a price and reference sizes are complete', () => {
   for (const product of offers) assert.ok(product.price && product.price > 0, product.slug);
   assert.deepEqual(sizes.map((size) => size.name), ['Solteiro', 'Solteirão', 'Casal', 'Queen', 'King']);
 });
+

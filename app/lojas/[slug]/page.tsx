@@ -13,6 +13,10 @@ const localContent: Record<Store["slug"], { intro: string; context: string }> = 
     intro: "No Shopping Itaigara, a Supreme aproxima conforto e design de quem busca olhar com mais atenção para o ambiente onde descansa.",
     context: "Antes da visita, compartilhe as medidas e as referências do seu projeto para orientar a conversa com a unidade.",
   },
+  paralela: {
+    intro: "No Shopping Paralela, conheça a Supreme no piso L1, em frente aos Correios, e encontre opções de colchões, camas e cabeceiras para o seu espaço de descanso.",
+    context: "Visite a loja D108 ou converse pelo WhatsApp. Leve as medidas e as referências do seu ambiente para orientar a escolha com a unidade.",
+  },
 };
 
 export function generateStaticParams() {
@@ -25,10 +29,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   const title = store.slug === "brotas"
     ? "Supreme Colchões em Brotas, Salvador"
-    : "Supreme Colchões no Itaigara, Salvador";
+    : store.slug === "paralela"
+      ? "Supreme Colchões no Shopping Paralela, Salvador"
+      : "Supreme Colchões no Itaigara, Salvador";
   const description = store.slug === "brotas"
     ? "Conheça a unidade Supreme Colchões em Brotas, Salvador, com endereço, horário, telefone, WhatsApp e rota."
-    : "Conheça a unidade Supreme Colchões no Shopping Itaigara, Salvador, com endereço, horário, telefone, WhatsApp e rota.";
+    : store.slug === "paralela"
+      ? "Visite a Supreme Colchões no Shopping Paralela, loja D108, piso L1, em frente aos Correios. Das 9h às 22h. Consulte telefone, WhatsApp e rota."
+      : "Conheça a unidade Supreme Colchões no Shopping Itaigara, Salvador, com endereço, horário, telefone, WhatsApp e rota.";
 
   return {
     title,
@@ -79,3 +87,4 @@ export default async function StoreLocationPage({ params }: { params: Promise<{ 
     </main>
   );
 }
+

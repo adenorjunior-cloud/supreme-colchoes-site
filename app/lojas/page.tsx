@@ -5,7 +5,7 @@ import { stores } from "@/lib/stores";
 
 export const metadata: Metadata = {
   title: "Lojas Supreme Colchões em Salvador",
-  description: "Conheça as unidades Supreme Colchões em Brotas e no Itaigara, Salvador, e encontre o melhor ponto de partida para conversar sobre seu ambiente.",
+  description: "Conheça as unidades Supreme Colchões em Brotas, no Shopping Itaigara e no Shopping Paralela, Salvador. Consulte endereços, horários, contatos e rotas.",
   alternates: { canonical: "/lojas/" },
 };
 
@@ -21,7 +21,7 @@ export default function StoresPage() {
       <section className="locations section" aria-labelledby="locations-title">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">DUAS UNIDADES, UMA EXPERIÊNCIA DE CONFORTO</p>
+            <p className="eyebrow">TRÊS UNIDADES, UMA EXPERIÊNCIA DE CONFORTO</p>
             <h2 id="locations-title">Escolha onde<br />começar a <em>conversa.</em></h2>
           </div>
         </div>
@@ -48,3 +48,4 @@ export default function StoresPage() {
     </main>
   );
 }
+

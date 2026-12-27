@@ -4,7 +4,7 @@ const supremeConfirmedAt = "2026-10-18";
 const supremeConfirmationSource = "Dados comerciais confirmados pelo proprietário em 18/10/2026";
 
 export type Store = {
-  slug: "brotas" | "itaigara";
+  slug: "brotas" | "itaigara" | "paralela";
   name: string;
   neighborhood: string;
   address: string;
@@ -44,8 +44,22 @@ export const stores: Store[] = [
     confirmedAt: supremeConfirmedAt,
     confirmationSource: supremeConfirmationSource,
   },
+  {
+    slug: "paralela",
+    name: "Supreme Colchões Shopping Paralela",
+    neighborhood: "Paralela",
+    address: "Av. Luís Viana Filho, 8544, Shopping Paralela, loja D108, piso L1, Salvador/BA",
+    reference: "Em frente aos Correios.",
+    phone: "(71) 3838-8535",
+    whatsapp: "(71) 99321-8905",
+    hours: "Das 9h às 22h.",
+    mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shopping+Paralela+Av.+Luis+Viana+Filho+8544+Salvador+BA",
+    confirmedAt: "2026-12-26",
+    confirmationSource: "Contatos, horário, piso e referência confirmados pelo proprietário em 26/12/2026; endereço e loja D108 conforme projeto da unidade.",
+  },
 ];
 
 export function getStore(slug: string) {
   return stores.find((store) => store.slug === slug);
 }
+

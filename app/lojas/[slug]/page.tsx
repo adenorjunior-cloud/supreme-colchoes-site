@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const description = store.slug === "brotas"
     ? "Conheça a unidade Supreme Colchões em Brotas, Salvador, com endereço, horário, telefone, WhatsApp e rota."
     : store.slug === "paralela"
-      ? "Visite a Supreme Colchões no Shopping Paralela, loja D108, piso L1, em frente aos Correios. Das 9h às 22h. Consulte telefone, WhatsApp e rota."
+      ? `Visite a Supreme Colchões no Shopping Paralela, loja D108, piso L1, em frente aos Correios. ${store.hours} Consulte telefone, WhatsApp e rota.`
       : "Conheça a unidade Supreme Colchões no Shopping Itaigara, Salvador, com endereço, horário, telefone, WhatsApp e rota.";
 
   return {

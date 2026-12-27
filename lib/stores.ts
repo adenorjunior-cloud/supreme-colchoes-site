@@ -52,7 +52,7 @@ export const stores: Store[] = [
     reference: "Em frente aos Correios.",
     phone: "(71) 3838-8535",
     whatsapp: "(71) 99321-8905",
-    hours: "Das 9h às 22h.",
+    hours: "Segunda a sábado, das 9h às 22h; domingo, das 13h às 21h.",
     mapsUrl: "https://www.google.com/maps/search/?api=1&query=Shopping+Paralela+Av.+Luis+Viana+Filho+8544+Salvador+BA",
     confirmedAt: "2026-12-26",
     confirmationSource: "Contatos, horário, piso e referência confirmados pelo proprietário em 26/12/2026; endereço e loja D108 conforme projeto da unidade.",
